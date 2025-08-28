@@ -1,0 +1,18 @@
+```python
+import random
+
+# Generate a random list of integers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in descending order
+sorted_list = sorted(random_list, reverse=True)
+
+# Print the sorted list
+print(sorted_list)
+
+# Calculate the sum of the list
+list_sum = sum(sorted_list)
+
+# Print the sum of the list
+print(list_sum)
+```
